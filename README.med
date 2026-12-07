@@ -1,0 +1,88 @@
+
+# Logistics Data Collection and Cleaning Using Python
+
+## Project Overview
+This project focuses on collecting, exploring, cleaning
+and preparing logistics-related data for analysis using
+Python and Pandas.
+
+## Objectives
+- Collect public logistics-related datasets.
+- Explore dataset structure and quality.
+- Handle missing values and duplicate records.
+- Normalize date and numerical formats.
+- Merge relevant datasets.
+- Prepare analysis-ready CSV files.
+
+## Dataset
+Brazilian E-Commerce Public Dataset by Olist.
+
+Source:
+https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+Required files:
+- olist_orders_dataset.csv
+- olist_order_items_dataset.csv
+
+Place downloaded files inside data/raw/.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Git and GitHub
+- VS Code
+
+## Project Structure
+- data/: Raw and cleaned datasets
+- scripts/: Python implementation
+- report/: Project documentation
+
+## Installation
+
+Clone the repository:
+
+git clone https://github.com/YOUR_USERNAME/Logistics-Data-Cleaning.git
+
+Navigate into the project:
+
+cd Logistics-Data-Cleaning
+
+Create virtual environment:
+
+python -m venv venv
+
+Activate environment:
+
+Windows:
+venv\Scripts\activate
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+## Execution Order
+
+python scripts/load_data.py
+
+python scripts/explore_data.py
+
+python scripts/clean_data.py
+
+python scripts/merge_data.py
+
+python scripts/visualization.py
+
+## Expected Outcomes
+- Cleaned orders dataset
+- Cleaned order items dataset
+- Merged logistics dataset
+- Order status visualization
+- Delivery time visualization
+
+## Documentation
+Refer to the project report in the report folder.
+
+## Author
+Gitanjali Gaikwad
