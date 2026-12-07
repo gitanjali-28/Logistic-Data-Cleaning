@@ -1,0 +1,23 @@
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw and generated data
+data/raw/*
+data/cleaned/*
+!data/raw/.gitkeep
+!data/cleaned/.gitkeep
+
+# Local environment and editor
+.env
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
